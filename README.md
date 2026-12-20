@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| Kelompok | M Adhwa Athallah Tsani Anargya - 5025251215<br>Farrel - 5025251187 |
+| Kelompok | M Adhwa Athallah Tsani Anargya - 5025251215<br>Farrel Rizqi Pangestu - 5025251187 |
 | Front end | React + Vite + Bootstrap 5 (folder `frontend`) |
 | Back end | PHP + MySQL, REST API berformat JSON (folder `backend`) |
 
