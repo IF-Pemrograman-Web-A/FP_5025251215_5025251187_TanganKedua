@@ -359,6 +359,7 @@ Kode HTTP yang dipakai: `200`, `201`, `400` (input salah), `401` (belum login), 
 https://adhwa-todo.infinityfreeapp.com
 
 ## Video Demo
-
+https://drive.google.com/file/d/1g2pRs0UfGn7Wy8ZaKcuPLZLeW-CCV_Gl/view?usp=sharingv
 
 ## Penggunaan AI
+https://claude.ai/share/9feda0d3-506a-4e20-89a2-78b65b991bd9
